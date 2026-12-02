@@ -8,6 +8,7 @@ require("core.autocmd")
 
 require("plugins.lsp")
 require("plugins.markdown")
+require("plugins.snacks")
 -- require("plugins.treesitter") -- Was commented: possible past problems w this.
 require("plugins.telescope")
 require("plugins.cmp")

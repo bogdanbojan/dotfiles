@@ -3,6 +3,7 @@ vim.pack.add({
     { src = "https://github.com/nvim-lua/plenary.nvim" },
     { src = "https://github.com/rktjmp/lush.nvim" },
     { src = "https://github.com/MeanderingProgrammer/render-markdown.nvim" },
+    { src = "https://github.com/folke/snacks.nvim" },
 
     -- Themes
     { src = "https://github.com/zenbones-theme/zenbones.nvim" },

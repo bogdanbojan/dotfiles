@@ -38,7 +38,10 @@ vim.keymap.set("n", "<leader>sh", "<C-w>s")                                     
 vim.keymap.set("n", "<leader>se", "<C-w>=")                                                                -- Make split windows equal size
 vim.keymap.set("n", "<leader>sx", ":close<CR>")                                                            -- Close current window
 
-vim.keymap.set("n", "<leader>swd", ":tcd %:p:h<CR>")                                                       -- Set working dir to current file's directory
+vim.keymap.set("n", "<leader>swd", function()
+	local dir = require("oil").get_current_dir() or vim.fn.expand("%:p:h")
+	vim.cmd.tcd(vim.fn.fnameescape(dir))
+end, { desc = "Set tab working dir to current file/oil directory" })
 
 vim.api.nvim_set_keymap('n', '<leader>rn', ':set relativenumber<CR>', { noremap = true, silent = true })   -- Set relative number
 vim.api.nvim_set_keymap('n', '<leader>sn', ':set norelativenumber<CR>', { noremap = true, silent = true }) -- Set absolute number
