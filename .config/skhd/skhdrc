@@ -71,7 +71,8 @@ cmd + shift - s : yabai -m window --space 9
 ############################################################
 
 # Close window
-cmd - q : yabai -m window --close
+cmd + shift - q : yabai -m window --close
+# cmd + shift - q   : kill $(yabai -m query --windows --window | jq .pid)
 
 ############################################################
 # RELOAD
