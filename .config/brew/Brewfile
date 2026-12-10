@@ -51,6 +51,8 @@ brew "ripgrep"
 brew "ruby"
 # Safe, concurrent, practical language
 brew "rust"
+# Change macOS audio source from the command-line
+brew "switchaudio-osx"
 # Modernized, complete, self-contained TeX/LaTeX engine
 brew "tectonic"
 # Command-line interface for running and interacting with Temporal Server and UI
