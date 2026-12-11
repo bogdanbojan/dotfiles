@@ -67,14 +67,13 @@ function todo
     echo $file
 end
 
-# List this week's (Mon-Sun) daily todo files, e.g. `nvim (todo_week)`.
+# This week's big-goals file (ISO week, e.g. 2026-W50.txt), e.g. `nvim (todo_week)`.
 function todo_week
-    set -l back (math (date +%u) - 1)
-    set -l monday (date -v-{$back}d +%F)
-    for i in (seq 0 6)
-        set -l file ~/todo/(date -j -v+{$i}d -f %F $monday +%F).txt
-        test -f $file; and echo $file
-    end
+    set -l dir ~/todo
+    mkdir -p $dir
+    set -l file $dir/(date +%G-W%V).txt
+    touch $file
+    echo $file
 end
 
 # Fish git prompt
