@@ -25,10 +25,9 @@ yabai -m config left_padding   10
 yabai -m config right_padding  10
 yabai -m config window_gap     10
 
-# Don’t auto-fullscreen apps
+# New windows go into the second (right/bottom) half of the split
 yabai -m config window_placement second_child
 
-yabai -m signal --add app='^Ghostty$' event=window_created action='yabai -m space --focus next; sleep 0.01; yabai -m space --focus prev'
-yabai -m signal --add app='^Ghostty$' event=window_destroyed action='yabai -m space --focus next; sleep 0.01; yabai -m space --focus prev'
-yabai -m signal --add app='^Finder$' event=window_created action='yabai -m space --focus next; sleep 0.01; yabai -m space --focus prev'
-yabai -m signal --add app='^Finder$' event=window_destroyed action='yabai -m space --focus next; sleep 0.01; yabai -m space --focus prev'
+# Keep native macOS tabs (Ghostty, Finder, Terminal) in a single tile.
+# Christian-SC26/yabai fork option; replaces the old focus-bounce signals.
+yabai -m config window_native_tabs on
