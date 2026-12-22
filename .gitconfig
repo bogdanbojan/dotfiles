@@ -4,8 +4,6 @@
 	signingkey = hello@bogdanbojan.com
 [url "git@github.com:"]
 	insteadOf = https://github.com/
-[includeIf "gitdir:~/go/src/github.com/VUSTruck/"]
-    path = ~/.gitconfig-vustruck
 [core]
 	hooksPath = /home/bbojan/.git-hooks
 	autocrlf = input
