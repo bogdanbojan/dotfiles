@@ -61,7 +61,7 @@ cmd + shift - 9 : yabai -m window --space 9; yabai -m space --focus 9
 ############################################################
 
 # Toggle scratchpad
-cmd - s : yabai -m space --focus 9 || yabai -m space --focus previous
+cmd - s : yabai -m space --focus 9 || yabai -m space --focus recent
 
 # Send window to scratchpad
 cmd + shift - s : yabai -m window --space 9
