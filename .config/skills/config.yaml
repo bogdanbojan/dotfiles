@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=https://skills.sh/schemas/config.json
+# Global skills CLI configuration
+# Project settings take precedence for each key.
+# Only the global config can set scope, telemetry, audit and git.
+
+# Default scope for commands: project | global
+# scope: global
+
+# Send anonymous usage telemetry: true | false
+# telemetry: true
+
+# Install method: auto | symlink | copy
+# mode: auto
+
+# Manage .gitignore entries for project skills: auto | always | false
+# gitignore: auto
+
+# Security audit checks: true | false | { enabled, exclude }
+# audit:
+#   enabled: true
+#   exclude:
+#     - owner/repo
+
+# Skill names or glob patterns to skip when installing
+# exclude: []
+
+# Git clone settings
+# git:
+#   submodules: same-host   # same-host | all
+
+# Target agent rules
+# agents:
+#   include: [claude-code, codex]
+#   exclude: []
+#   default: [claude-code]
+
+# Well-known discovery endpoints (default: 1MiB, max: 64MiB)
+# wellKnown:
+#   maxIndexSize: 1MiB
+
+scope: global
+agents:
+  default:
+    - claude-code
+mode: copy
+telemetry: false
